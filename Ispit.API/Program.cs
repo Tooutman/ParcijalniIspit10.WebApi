@@ -1,4 +1,4 @@
-using Ispit.API.DbContext;
+using Ispit.API.Context;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
